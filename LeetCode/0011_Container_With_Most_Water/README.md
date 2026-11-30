@@ -55,11 +55,11 @@ Return *the maximum amount of water a container can store*.
 | Problem ID      | 0011                    |
 | Difficulty      | Medium                    |
 | Language        | C++                     |
-| Runtime         | 4 ms                    |
-| Beats           | 20.61%                    |
+| Runtime         | 0 ms                    |
+| Beats           | 100.00%                    |
 | Memory          | 63 MB                    |
-| Memory Beats    | 49.72%                    |
-| Submission Date | Jul 28, 2026 |
+| Memory Beats    | 22.80%                    |
+| Submission Date | Nov 30, 2026 |
 
 ---
 
