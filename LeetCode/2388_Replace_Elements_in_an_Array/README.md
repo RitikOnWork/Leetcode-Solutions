@@ -1,0 +1,121 @@
+# 2388. Replace Elements in an Array
+
+## 🔗 Original Problem
+
+[LeetCode - Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)
+
+---
+
+## 📝 Problem Statement
+
+You are given a **0-indexed** array `nums` that consists of `n` **distinct** positive integers. Apply `m` operations to this array, where in the `i^t^h` operation you replace the number `operations[i][0]` with `operations[i][1]`.
+
+It is guaranteed that in the `i^t^h` operation:
+
+	- `operations[i][0]` **exists** in `nums`.
+
+	- `operations[i][1]` does **not** exist in `nums`.
+
+Return *the array obtained after applying all the operations*.
+
+---
+
+## 💡 Examples
+
+**Example 1:**
+
+**Input:** nums = [1,2,4,6], operations = [[1,3],[4,7],[6,1]]
+**Output:** [3,2,7,1]
+**Explanation:** We perform the following operations on nums:
+- Replace the number 1 with 3. nums becomes [<u>**3**</u>,2,4,6].
+- Replace the number 4 with 7. nums becomes [3,2,<u>**7**</u>,6].
+- Replace the number 6 with 1. nums becomes [3,2,7,<u>**1**</u>].
+We return the final array [3,2,7,1].
+</pre>
+
+**Example 2:**
+
+**Input:** nums = [1,2], operations = [[1,3],[2,1],[3,2]]
+**Output:** [2,1]
+**Explanation:** We perform the following operations to nums:
+- Replace the number 1 with 3. nums becomes [<u>**3**</u>,2].
+- Replace the number 2 with 1. nums becomes [3,<u>**1**</u>].
+- Replace the number 3 with 2. nums becomes [<u>**2**</u>,1].
+We return the array [2,1].
+</pre>
+
+---
+
+## 📌 Constraints
+
+</strong>
+
+	- `n == nums.length`
+
+	- `m == operations.length`
+
+	- `1 <= n, m <= 10⁵`
+
+	- All the values of `nums` are **distinct**.
+
+	- `operations[i].length == 2`
+
+	- `1 <= nums[i], operations[i][0], operations[i][1] <= 10⁶`
+
+	- `operations[i][0]` will exist in `nums` when applying the `i^t^h` operation.
+
+	- `operations[i][1]` will not exist in `nums` when applying the `i^t^h` operation.
+
+---
+
+## 📊 Metadata
+
+| Property        | Value                   |
+| --------------- | ----------------------- |
+| Problem ID      | 2388                    |
+| Difficulty      | Medium                    |
+| Language        | C++                     |
+| Runtime         | 112 ms                    |
+| Beats           | 51.60%                    |
+| Memory          | 134 MB                    |
+| Memory Beats    | 57.05%                    |
+| Submission Date | Dec 10, 2026 |
+
+---
+
+## 💻 Solution
+
+The actual code is stored in:
+
+[solution.cpp](solution.cpp)
+
+---
+
+## 🏷️ Tags
+
+* Array
+* Hash Table
+* Simulation
+
+---
+
+## 📚 Related Topics
+
+* [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/)
+* [Maximum Number of Integers to Choose From a Range I](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/)
+* [Maximum Number of Integers to Choose From a Range II](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-ii/)
+
+---
+
+## 📈 Complexity
+
+* **Time Complexity:** O(n)
+* **Space Complexity:** O(n)
+
+---
+
+## 📖 Notes
+
+## Personal Notes
+
+> Add your own notes here.
