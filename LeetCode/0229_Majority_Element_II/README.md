@@ -55,11 +55,11 @@ Given an integer array of size `n`, find all elements that appear more than `&lf
 | Problem ID      | 0229                    |
 | Difficulty      | Medium                    |
 | Language        | C++                     |
-| Runtime         | 7 ms                    |
-| Beats           | 40.37%                    |
-| Memory          | 26.6 MB                    |
-| Memory Beats    | 10.70%                    |
-| Submission Date | Jul 5, 2026 |
+| Runtime         | 10 ms                    |
+| Beats           | 22.27%                    |
+| Memory          | 26.5 MB                    |
+| Memory Beats    | 18.40%                    |
+| Submission Date | Dec 22, 2026 |
 
 ---
 
@@ -77,6 +77,7 @@ The actual code is stored in:
 * Hash Table
 * Sorting
 * Counting
+* Boyer–Moore Majority Vote Algorithm
 
 ---
 
