@@ -58,11 +58,11 @@ Given an integer array `nums`, find the <span data-keyword="subarray-nonempty">s
 | Problem ID      | 0053                    |
 | Difficulty      | Medium                    |
 | Language        | C++                     |
-| Runtime         | 1 ms                    |
-| Beats           | 29.72%                    |
+| Runtime         | 0 ms                    |
+| Beats           | 100.00%                    |
 | Memory          | 71.5 MB                    |
-| Memory Beats    | 93.92%                    |
-| Submission Date | Nov 2, 2026 |
+| Memory Beats    | 79.37%                    |
+| Submission Date | Dec 22, 2026 |
 
 ---
 
