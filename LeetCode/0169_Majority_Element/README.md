@@ -54,11 +54,11 @@ The majority element is the element that appears more than `&lfloor;n / 2&rfloor
 | Problem ID      | 0169                    |
 | Difficulty      | Easy                    |
 | Language        | C++                     |
-| Runtime         | 0 ms                    |
-| Beats           | 100.00%                    |
-| Memory          | 28.1 MB                    |
-| Memory Beats    | 66.63%                    |
-| Submission Date | Jul 5, 2026 |
+| Runtime         | 5 ms                    |
+| Beats           | 20.97%                    |
+| Memory          | 42 MB                    |
+| Memory Beats    | 69.15%                    |
+| Submission Date | Dec 22, 2026 |
 
 ---
 
@@ -77,6 +77,7 @@ The actual code is stored in:
 * Divide and Conquer
 * Sorting
 * Counting
+* Boyer–Moore Majority Vote Algorithm
 
 ---
 
@@ -94,7 +95,7 @@ The actual code is stored in:
 
 ## 📈 Complexity
 
-* **Time Complexity:** O(n)
+* **Time Complexity:** O(n log n)
 * **Space Complexity:** O(n)
 
 ---
