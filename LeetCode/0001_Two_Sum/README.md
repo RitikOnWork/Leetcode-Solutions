@@ -74,11 +74,11 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 | Problem ID      | 0001                    |
 | Difficulty      | Easy                    |
 | Language        | C++                     |
-| Runtime         | 2 ms                    |
-| Beats           | 74.67%                    |
-| Memory          | 14.7 MB                    |
-| Memory Beats    | 55.45%                    |
-| Submission Date | Nov 19, 2026 |
+| Runtime         | 1 ms                    |
+| Beats           | 98.73%                    |
+| Memory          | 14.8 MB                    |
+| Memory Beats    | 40.30%                    |
+| Submission Date | Dec 30, 2026 |
 
 ---
 
