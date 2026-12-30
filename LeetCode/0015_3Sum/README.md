@@ -61,11 +61,11 @@ Notice that the order of the output and the order of the triplets does not matte
 | Problem ID      | 0015                    |
 | Difficulty      | Medium                    |
 | Language        | C++                     |
-| Runtime         | 51 ms                    |
-| Beats           | 41.61%                    |
+| Runtime         | 46 ms                    |
+| Beats           | 75.78%                    |
 | Memory          | 29.1 MB                    |
-| Memory Beats    | 68.82%                    |
-| Submission Date | Nov 7, 2026 |
+| Memory Beats    | 61.73%                    |
+| Submission Date | Dec 30, 2026 |
 
 ---
 
